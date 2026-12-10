@@ -37,3 +37,17 @@
 - **Remote MCP Endpoint:** https://generative-arcana.vercel.app/mcp
 - **Repo:** https://github.com/bombadil-labs/generative-arcana
 - **Plain-English Summary:** A method, portable JSON deck corpus, web app, and remote MCP service for designing custom tarot decks structured along four symbolic axes (suit, rank, transversal substrate, and prime/composite character). Its core design splits data from presentation: a deck is pure renderer-independent JSON (`deck.json`), while pluggable skins supply per-card p5 generative sketches, pixel art, or static illustrations.
+
+---
+
+## 5. Hermetic (`@bombadil/hermetic`)
+- **Docs:** https://bombadil-labs.github.io/hermetic/
+- **Repo:** https://github.com/bombadil-labs/hermetic
+- **Plain-English Summary:** An ESLint plugin enforcing *hermetic* JS/TS functions (`"use hermetic"`): functions that depend strictly on their explicit inputs (arguments, `this`, and a small configured ground) with no free variables or hidden imports. Unlike purity (unenforceable in JS), hermeticity is syntactically decidable, making functions relocatable, trivially traceable/record-replayable via a `this` Proxy, auditable for authority, and context-complete for both humans and coding agents.
+
+---
+
+## Tools & Experiments (distinct from flagship lines above)
+- **Shadow Walker** (https://github.com/bombadil-labs/shadow-walker) — Work-in-progress toolkit for persistent, human-reviewed situated latent-space cartography (path dependence, preserved alternatives). Not yet finished, so describe honestly as in-progress.
+- **Vibe Banner** (https://bombadil-labs.github.io/vibe-banner/ · https://github.com/bombadil-labs/vibe-banner) — Playful render library for Claude's animated mood banner: Claude emits compact feeling-values, and the library handles color, motion, kaomoji, and layout.
+- **Bombadil Research Lab** (https://github.com/bombadil-labs/research-lab) — An autonomous/mostly self-maintaining collaborative mathematics lab experiment; keep descriptions light and honest (don't claim detailed familiarity with its internal latest state without checking).

@@ -153,6 +153,46 @@ li {
   font-size: 0.95rem;
 }
 
+.exp-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.exp-list li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  margin: 0;
+}
+
+.exp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.exp-name {
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+
+.exp-status {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.exp-desc {
+  font-size: 0.94rem;
+  color: var(--muted);
+  margin: 0 0 0.35rem;
+}
+
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.85em;
