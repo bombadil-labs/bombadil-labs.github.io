@@ -29,3 +29,11 @@
 - **Site:** https://bombadil-labs.github.io/groovy-commutator/
 - **Repo:** https://github.com/bombadil-labs/groovy-commutator
 - **Plain-English Summary:** An operator-commutator framework for cellular automata generalized from a single rule's self-commutator to the relationship *between* pairs of rules. Explores history repairability, coarse-grained prediction, reversible second-order memory, nonuniform rule fields, and the core question of which distinctions a representation can safely discard versus which it must retain.
+
+---
+
+## 4. Generative Arcana (`generative-arcana`)
+- **Web App:** https://generative-arcana.vercel.app/
+- **Remote MCP Endpoint:** https://generative-arcana.vercel.app/mcp
+- **Repo:** https://github.com/bombadil-labs/generative-arcana
+- **Plain-English Summary:** A method, portable JSON deck corpus, web app, and remote MCP service for designing custom tarot decks structured along four symbolic axes (suit, rank, transversal substrate, and prime/composite character). Its core design splits data from presentation: a deck is pure renderer-independent JSON (`deck.json`), while pluggable skins supply per-card p5 generative sketches, pixel art, or static illustrations.
