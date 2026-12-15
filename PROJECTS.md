@@ -25,7 +25,11 @@
 
 ---
 
-## 3. Groovy Commutator (`groovy-commutator`)
+## 3. Groovy Lab and Groovy Commutator
+- Groovy Lab studies which experiments reveal differences hidden by a limited view of a cellular automaton. https://github.com/bombadil-labs/groovy-lab
+- Project description and links only. G001 awaits independent review. Archive labels confer no clearance for new findings.
+
+### Groovy Commutator archive
 - **Site:** https://bombadil-labs.github.io/groovy-commutator/
 - **Repo:** https://github.com/bombadil-labs/groovy-commutator
 - **Plain-English Summary:** An operator-commutator framework for cellular automata generalized from a single rule's self-commutator to the relationship *between* pairs of rules. Explores history repairability, coarse-grained prediction, reversible second-order memory, nonuniform rule fields, and the core question of which distinctions a representation can safely discard versus which it must retain.
