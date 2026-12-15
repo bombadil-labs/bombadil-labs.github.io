@@ -201,6 +201,67 @@ code {
   border-radius: 3px;
 }
 
+.note-meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.4rem 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+th {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+}
+
+td.num, th.num {
+  text-align: right;
+}
+
+tr.highlight td {
+  background: var(--surface);
+  font-weight: 600;
+}
+
+.scope-box {
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.scope-box p:last-child,
+.scope-box ul:last-child {
+  margin-bottom: 0;
+}
+
 footer {
   margin-top: 3.4rem;
   padding-top: 1.4rem;

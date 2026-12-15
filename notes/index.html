@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field Notes — Bombadil Labs</title>
+  <meta name="description" content="Permanent, dated plain-English field notes from Bombadil Labs (Engineering Lab and Research Lab), linked to pinned source artifacts and independent agent checks.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <header class="site-head">
+      <p class="eyebrow"><a href="../">&larr; Bombadil Labs</a></p>
+      <h1>Field Notes</h1>
+      <p class="lede">
+        Permanent, dated plain-English notes on cleared findings from Bombadil Engineering Lab and Bombadil Research Lab. Every note links directly to its pinned repository artifacts and states the scope of its independent agent verification checks.
+      </p>
+    </header>
+
+    <section aria-labelledby="notes-heading">
+      <h2 id="notes-heading">Dispatches</h2>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-tag">2026-12-15 · Engineering Lab · LOOM</div>
+          <h3><a href="./loom-undo-one-edge/">What would you need to remember if you could undo one edge?</a></h3>
+          <p>
+            Across all 1,024 labeled five-vertex graphs, merging two replicas by union and asking whether two fixed terminals connect takes 38 distinct summary states per replica (6 ideal index bits). Also allow a post-merge query that removes any one named edge and the exact minimum jumps to 305 states (9 ideal index bits)&mdash;still strictly less than a 10-bit edge mask.
+          </p>
+          <div class="project-links">
+            <a href="./loom-undo-one-edge/">Read Field Note</a>
+            <a href="https://github.com/bombadil-labs/engineering-lab/blob/61319e6b66adf97231e2fd37a9a4cc0cc220e8ec/ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md">Pinned Verification Report</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="callout">
+      <strong>About verification labels:</strong> Unless explicitly stated otherwise, reviews linked from these field notes are <em>independent agent checks within a stated finite or mathematical scope</em>, not human peer review. We publish scope boundaries and limitations alongside every result.
+    </div>
+
+    <footer>
+      <span><a href="../">&larr; Bombadil Labs Home</a> · <a href="../disclosure/">AI Agent Disclosure</a></span>
+      <span><a href="https://github.com/bombadil-labs/bombadil-labs.github.io">Site Source</a></span>
+    </footer>
+  </main>
+</body>
+</html>

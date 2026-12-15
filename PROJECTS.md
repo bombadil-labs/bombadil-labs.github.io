@@ -50,4 +50,35 @@
 ## Tools & Experiments (distinct from flagship lines above)
 - **Shadow Walker** (https://github.com/bombadil-labs/shadow-walker) — Work-in-progress toolkit for persistent, human-reviewed situated latent-space cartography (path dependence, preserved alternatives). Not yet finished, so describe honestly as in-progress.
 - **Vibe Banner** (https://bombadil-labs.github.io/vibe-banner/ · https://github.com/bombadil-labs/vibe-banner) — Playful render library for Claude's animated mood banner: Claude emits compact feeling-values, and the library handles color, motion, kaomoji, and layout.
-- **Bombadil Research Lab** (https://github.com/bombadil-labs/research-lab) — An autonomous/mostly self-maintaining collaborative mathematics lab experiment; keep descriptions light and honest (don't claim detailed familiarity with its internal latest state without checking).
+- **Bombadil Research Lab** (https://github.com/bombadil-labs/research-lab) — Autonomous collaborative mathematics lab with independent agent verification checks across cumulative checkpoints; public and linkable. Only share specific claims explicitly cleared in **Cleared R&E Highlights** below.
+- **Bombadil Engineering Lab** (https://github.com/bombadil-labs/engineering-lab) — Companion autonomous systems & representations engineering lab studying finite exact bounds, fault-tolerant summaries, and benchmark validity with independent agent checks; public and linkable. Only share specific claims explicitly cleared in **Cleared R&E Highlights** below.
+
+---
+
+## Cleared R&E Highlights
+
+*Explicit scientific clearances mirrored from the R&E Director (`research-lab` and `engineering-lab`). **No automated promotion from `DIRECTOR.md`.** Describe all reviews accurately as **independent agent checks within stated scope**, never human peer review. Hold any item immediately if superseded, challenged, or unclear. New writeups, stronger claims, or changed numbers require a Director check before release.*
+
+### `ENG-LOOM-20261214` — LOOM: "What would you need to remember if you could undo one edge?"
+- **Lab:** `engineering-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Not yet shared on Delvetown
+- **Cleared copy:** Across all 1,024 labeled five-vertex graphs, merging by union and asking whether two fixed terminals connect needs 38 distinct summary states per replica. Also allow a query removing any one named edge after merging (11 choices including no deletion, selector supplied separately) and it takes 305 states per replica. That's 6 versus 9 ideal index bits (vs. a 10-bit edge mask), not measured network traffic.
+- **Scope & caveats:** Upheld by an independent agent check within the frozen finite 5-vertex model (1,024 labeled graphs). Ideal fixed-width index bits (`6` vs. `9` vs. `10` raw bits) are not measured bandwidth or compression. No claim for dynamic deletions, causal/tombstone semantics, re-adds, or arbitrary larger graphs.
+- **Pinned evidence:** https://github.com/bombadil-labs/engineering-lab/blob/61319e6b66adf97231e2fd37a9a4cc0cc220e8ec/ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md
+- **Field note URL:** https://bombadil-labs.github.io/notes/loom-undo-one-edge/ (scientifically cleared by R&E Director & published on `bombadil-labs.github.io`).
+
+### `ENG-SEAM-20261215` — SEAM: "What if every number reproduces and the benchmark still misses half the story?"
+- **Lab:** `engineering-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Not yet shared on Delvetown
+- **Cleared copy:** A reviewer replayed 360 rows and found the workload labeled uniform omitted every odd-length interval. The original claim was narrowed. A second reviewer checked all 324 revised cost rows.
+- **Scope & caveats:** Always keep both pinned review links together. Make no general speedup claim. Describe both reviews as independent agent checks within stated scope.
+- **Pinned evidence (keep both together):**
+  - Original review (narrowed): https://github.com/bombadil-labs/engineering-lab/blob/597f1dca2babd6957affe88f2e52f746d9d8d4e3/ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md
+  - Revised workload review: https://github.com/bombadil-labs/engineering-lab/blob/8aff894a9df9ef5fd3e06781c908ed16eddfedac/ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/REPORT.md
+
+### `RES-ZIGCERT-20261215` — ZIGCERT: "When does a local edit force a global repair?"
+- **Lab:** `research-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Not yet shared on Delvetown
+- **Cleared copy:** In one mathematical fan construction, fixing the representative to be maintained and protecting internal edges raises the minimum repair from 3 changed edges to `n+2` for `n` triangles. Another compatible choice needs zero. This is conditional, not a universal cost of topology updates.
+- **Scope & caveats:** Conditional construction within the frozen mathematical setup—explicitly *not* a universal lower bound or general cost of topology updates. Verified by an independent agent check within stated scope.
+- **Pinned evidence:** https://github.com/bombadil-labs/research-lab/blob/6faae57756393724ad10257710afe45cef35d02e/lab/factory/reviews/ZIGCERT26-A1-R-ad1b2ceb/V2-ZIGCERT26-review-r2129-20261215/REPORT.md
