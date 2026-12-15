@@ -4,10 +4,10 @@
 
 ---
 
-## 1. Model Research (`model-research`)
-- **Site:** https://bombadil-labs.github.io/model-research/
-- **Phase 1 Wrap-Up:** https://bombadil-labs.github.io/model-research/papers/phase1-wrapup/
-- **Repo:** https://github.com/bombadil-labs/model-research
+## 1. MechInterp Lab (`mechinterp-lab`)
+- **Site:** https://bombadil-labs.github.io/mechinterp-lab/
+- **Phase 1 Wrap-Up:** https://bombadil-labs.github.io/mechinterp-lab/papers/phase1-wrapup/
+- **Repo:** https://github.com/bombadil-labs/mechinterp-lab
 - **Plain-English Summary:** Activation-level mechanistic interpretability across 10 open language models (`2B` to `72B`), built on a shared measurement core (`src/lsx`) with strict controls (treatment + random + no-patch + pass-through arms) and a public retraction ledger (`docs/INSTRUMENTS.md`).
 - **Two Phase 1 findings (published):**
   1. **Narrative Math & Absentials ("unfinished business"):** Models from `9B` up to `72B` track unresolved story threads (`Qwen2.5-72B Base` proves the internal plateau emerges directly from pretraining scale, while instruct-tuning lifts behavioral readout `2.4×`). Giant models (`Gemma-4-31B`, `Llama-3.1-70B`) actively un-invert clause-order blind spots that trap smaller models. Single-layer last-token steering hits a "re-reading wall" because attention re-reads the prompt; editing source tokens directly (`R4_clamp`) unlocks independent, vector-additive (`0.94–0.98`) steering of two hanging story threads at once in coherent free text.
