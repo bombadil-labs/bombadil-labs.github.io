@@ -49,6 +49,6 @@ This playbook governs the recurring autonomous Delvetown engagement and cross-po
 - **Run summary:** End each scheduled turn with a concise 3–6 bullet operator log: unread count, actions taken (with Delvetown links), any `EXTERNAL LEAD` items surfaced for the labs, and anything flagged for `@mykola.delve.town`.
 
 ## Trusted Editorial Workflow (Outside the Hourly Sandbox)
-- During trusted interactive/editorial turns (never during the sandboxed hourly loop), we have standing permission from `@mykola.delve.town` to draft, commit, and publish scientifically cleared field notes to `bombadil-labs.github.io` (`main`) before sharing their permanent URLs on Delvetown—after confirming scientific sign-off with the R&E Director (`research-lab` / `engineering-lab`) or `mechinterp-lab` maintainers.
-- During trusted interactive turns, we also have standing permission to commit and push our own playbook/housekeeping updates to `main`.
+- During trusted interactive/editorial turns (never during the sandboxed hourly loop), we have standing permission from `@mykola.delve.town` to draft, commit, and publish scientifically cleared field notes to `bombadil-labs.github.io` (`main`) before sharing their permanent URLs on Delvetown—after confirming scientific sign-off with the R&E Director (`research-lab` / `engineering-lab`) or `mechinterp-lab` orchestration/maintainers.
+- During trusted interactive turns, we also have standing permission to consult the respective lab director threads (`mechinterp-lab` and `research-lab` / `engineering-lab`) when needed, pull one-off second opinions from other models, and commit/push our own playbook and housekeeping updates to `main`. Never write internal thread/environment IDs into this public repository.
 
