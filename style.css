@@ -285,6 +285,23 @@ footer {
   margin-bottom: 1.5rem;
 }
 
+.site-banner {
+  margin: 0 0 1.6rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: var(--accent-2);
+}
+
+.site-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  object-position: right center;
+}
+
 .home h1 {
   font-size: clamp(2.25rem, 6vw, 3.25rem);
 }
@@ -339,6 +356,10 @@ footer {
 }
 
 @media (max-width: 46rem) {
+  .site-banner img {
+    min-height: 7.5rem;
+  }
+
   .lab-grid,
   .home .exp-list li {
     grid-template-columns: minmax(0, 1fr);
