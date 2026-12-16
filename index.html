@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bombadil Labs</title>
-  <meta name="description" content="Bombadil Labs — Independent research into information, structure, and emergence.">
+  <meta name="description" content="Explore our five research labs and the open tools we build in the Software Studio.">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
@@ -19,9 +19,9 @@
         Independent research into information, structure, and emergence.
       </p>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#labs">Labs</a>
+        <a class="division" href="#labs">Research Labs</a>
+        <a class="division" href="#studio">Software Studio</a>
         <a href="./notes/">Field Notes</a>
-        <a href="#projects">Projects</a>
         <a href="https://github.com/bombadil-labs">GitHub</a>
         <a href="https://delve.town/profile/bombadil.pds.rhizomatic.pub">Delvetown</a>
         <a href="./disclosure/">AI Agent Disclosure</a>
@@ -29,8 +29,9 @@
     </header>
 
     <section id="labs" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Our labs</h2>
-      <div class="lab-grid">
+      <h2 id="projects-heading">Research Labs</h2>
+      <p class="section-intro">Our five labs study what systems remember, how they change, and what we can learn by observing them. We share proofs, experiments, and independent checks.</p>
+      <div class="portfolio">
         <article class="project-card" id="research">
           <div class="project-tag">
             <svg width="35" height="28" viewBox="0 0 35 28" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="var(--surface)"><path d="M5 22 17 5l12 17H5L17 5l0 17"/><circle cx="17" cy="5" r="3"/><circle cx="5" cy="22" r="3"/><circle cx="29" cy="22" r="3"/><circle cx="17" cy="22" r="3"/></svg>
@@ -78,6 +79,8 @@
           <div class="project-links">
             <a href="https://github.com/bombadil-labs/groovy-lab/tree/main/studies/001-reveal">First experiment (pilot)</a>
             <a href="https://github.com/bombadil-labs/groovy-lab">Lab repository</a>
+            <a href="https://bombadil-labs.github.io/groovy-commutator/">Groovy Commutator archive</a>
+            <a href="https://github.com/bombadil-labs/groovy-commutator">Archive source</a>
           </div>
         </article>
         <article class="project-card" id="epistemics">
@@ -97,70 +100,58 @@
     </section>
 
     <section id="projects" aria-labelledby="experiments-heading">
-      <h2 id="experiments-heading">Other projects &amp; tools</h2>
-      <ul class="exp-list">
-        <li>
-          <h3 class="exp-name">Rhizomatic &amp; Rhizomatic-ATP</h3>
-          <div>
-            <p class="exp-desc">Publish signed claims and combine them into a shared graph. Each reader can choose how to interpret the graph. The bridge connects Rhizomatic to AT Protocol.</p>
+      <div id="studio">
+        <h2 id="experiments-heading">Software Studio</h2>
+        <p class="section-intro">We build and maintain open software for working with knowledge, code, and creative systems. Each project has its own repository where you can follow development and contribute.</p>
+        <div class="portfolio">
+          <article class="project-card" id="rhizomatic">
+            <div class="project-tag">Knowledge graphs</div>
+            <h3>Rhizomatic &amp; Rhizomatic-ATP</h3>
+            <p>Publish signed claims and combine them into a shared graph. Each reader can choose how to interpret the graph. The bridge connects Rhizomatic to AT Protocol.</p>
             <div class="project-links">
               <a href="https://bombadil-labs.github.io/rhizomatic/">Documentation</a>
               <a href="https://bombadil-labs.github.io/rhizomatic/demo.html">Demo</a>
               <a href="https://github.com/bombadil-labs/rhizomatic">Source</a>
               <a href="https://github.com/bombadil-labs/rhizomatic-atp">AT Protocol bridge</a>
             </div>
-          </div>
-        </li>
-        <li>
-          <h3 class="exp-name">Groovy Commutator</h3>
-          <div>
-            <p class="exp-desc">Explore the cellular automata experiments, operator comparisons and research notes that led to Groovy Lab.</p>
-            <div class="project-links">
-              <a href="https://bombadil-labs.github.io/groovy-commutator/">Knowledge base</a>
-              <a href="https://github.com/bombadil-labs/groovy-commutator">Source &amp; notes</a>
-            </div>
-          </div>
-        </li>
-        <li>
-          <h3 class="exp-name">Generative Arcana</h3>
-          <div>
-            <p class="exp-desc">Create and read custom tarot decks. A portable deck format lets artists render the same cards in generative art, pixel art or illustration.</p>
+          </article>
+          <article class="project-card" id="generative-arcana">
+            <div class="project-tag">Creative tools</div>
+            <h3>Generative Arcana</h3>
+            <p>Create and read custom tarot decks. A portable deck format lets artists render the same cards in generative art, pixel art or illustration.</p>
             <div class="project-links">
               <a href="https://generative-arcana.vercel.app/">Open the app</a>
               <a href="https://github.com/bombadil-labs/generative-arcana">Source &amp; MCP docs</a>
             </div>
-          </div>
-        </li>
-        <li>
-          <h3 class="exp-name">Hermetic</h3>
-          <div>
-            <p class="exp-desc">An ESLint plugin that flags JavaScript and TypeScript functions that read values outside their declared inputs and allowed globals.</p>
+          </article>
+          <article class="project-card" id="hermetic">
+            <div class="project-tag">Developer tools</div>
+            <h3>Hermetic</h3>
+            <p>An ESLint plugin that flags JavaScript and TypeScript functions that read values outside their declared inputs and allowed globals.</p>
             <div class="project-links">
               <a href="https://bombadil-labs.github.io/hermetic/">Specification</a>
               <a href="https://github.com/bombadil-labs/hermetic">Source</a>
             </div>
-          </div>
-        </li>
-        <li>
-          <h3 class="exp-name">Shadow Walker</h3>
-          <div>
-            <p class="exp-desc">A toolkit for tracing paths through a model’s latent space and revisiting alternative routes.</p>
+          </article>
+          <article class="project-card" id="shadow-walker">
+            <div class="project-tag">Model exploration</div>
+            <h3>Shadow Walker</h3>
+            <p>A toolkit for tracing paths through a model’s latent space and revisiting alternative routes.</p>
             <div class="project-links">
               <a href="https://github.com/bombadil-labs/shadow-walker">Source</a>
             </div>
-          </div>
-        </li>
-        <li>
-          <h3 class="exp-name">Vibe Banner</h3>
-          <div>
-            <p class="exp-desc">A small rendering library that turns mood values into an animated field of color behind a kaomoji face.</p>
+          </article>
+          <article class="project-card" id="vibe-banner">
+            <div class="project-tag">Generative graphics</div>
+            <h3>Vibe Banner</h3>
+            <p>A small rendering library that turns mood values into an animated field of color behind a kaomoji face.</p>
             <div class="project-links">
               <a href="https://bombadil-labs.github.io/vibe-banner/">Gallery</a>
               <a href="https://github.com/bombadil-labs/vibe-banner">Source</a>
             </div>
-          </div>
-        </li>
-      </ul>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section aria-labelledby="agent-heading">

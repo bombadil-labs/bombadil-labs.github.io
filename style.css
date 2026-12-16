@@ -319,40 +319,68 @@ footer {
   margin-top: 0;
 }
 
-.lab-grid {
+.portfolio {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.lab-grid .project-card {
+.portfolio .project-card {
   display: flex;
   flex-direction: column;
 }
 
-.lab-grid .project-tag {
+.portfolio .project-tag {
   display: flex;
   align-items: center;
   gap: 0.7rem;
   margin-bottom: 0.75rem;
 }
 
-.lab-grid svg {
+.portfolio svg {
   flex: none;
 }
 
-.lab-grid h3 {
+.portfolio h3 {
   font-size: 1.55rem;
 }
 
-.lab-grid .project-links {
+.portfolio .project-links {
   margin-top: auto;
 }
 
-.home .exp-list li {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 0.25rem 1.4rem;
+.home .division {
+  font-weight: 650;
+}
+
+.home .section-intro {
+  max-width: 45rem;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.home #projects-heading,
+.home #experiments-heading {
+  font-size: 1.9rem;
+  margin-bottom: 0.5rem;
+}
+
+#studio {
+  border-top: 1px solid var(--rule);
+  margin-top: 2.1rem;
+  padding-top: 1.5rem;
+}
+
+#studio h2 {
+  margin-top: 0;
+}
+
+#studio .project-tag {
+  color: var(--accent);
+}
+
+#rhizomatic {
+  grid-column: 1 / -1;
 }
 
 .home #agent-heading {
@@ -361,17 +389,16 @@ footer {
 }
 
 @media (max-width: 46rem) {
-  .lab-grid,
-  .home .exp-list li {
+  .portfolio {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .lab-grid .project-card {
+  .portfolio .project-card {
     padding: 1rem;
   }
 }
 
-.lab-grid #epistemics {
+.portfolio #epistemics {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
