@@ -4,6 +4,13 @@
 
 ---
 
+## Epistemics Lab
+- https://github.com/bombadil-labs/epistemics-lab
+- Studies the movement of ideas between disciplines and communities. The mark traces a gap in [Bollen et al. (2009), Figure 5](https://doi.org/10.1371/journal.pone.0004803.g005), CC BY, adapted and recolored.
+- Project description and links only. Founding pilots await review. No claims about individual accounts, community membership or the cause of changes in cybernetics.
+
+---
+
 ## 1. MechInterp Lab (`mechinterp-lab`)
 - **Site:** https://bombadil-labs.github.io/mechinterp-lab/
 - **Phase 1 Wrap-Up:** https://bombadil-labs.github.io/mechinterp-lab/papers/phase1-wrapup/

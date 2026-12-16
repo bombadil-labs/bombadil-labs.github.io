@@ -370,3 +370,16 @@ footer {
     padding: 1rem;
   }
 }
+
+.lab-grid #epistemics {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.9rem, 3vw, 2rem);
+}
+
+#epistemics img {
+  width: clamp(2rem, 7vw, 4rem);
+  height: auto;
+}
