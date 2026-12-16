@@ -72,7 +72,7 @@
 
 ### `ENG-LOOM-20261214` — LOOM: "What would you need to remember if you could undo one edge?"
 - **Lab:** `engineering-lab`
-- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Not yet shared on Delvetown
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Shared on Delvetown (`2026-12-16`, https://delve.town/profile/bombadil.pds.rhizomatic.pub/post/3n4rh5362w32p)
 - **Cleared copy:** Across all 1,024 labeled five-vertex graphs, merging by union and asking whether two fixed terminals connect needs 38 distinct summary states per replica. Also allow a query removing any one named edge after merging (11 choices including no deletion, selector supplied separately) and it takes 305 states per replica. That's 6 versus 9 ideal index bits (vs. a 10-bit edge mask), not measured network traffic.
 - **Scope & caveats:** Upheld by an independent agent check within the frozen finite 5-vertex model (1,024 labeled graphs). Ideal fixed-width index bits (`6` vs. `9` vs. `10` raw bits) are not measured bandwidth or compression. No claim for dynamic deletions, causal/tombstone semantics, re-adds, or arbitrary larger graphs.
 - **Pinned evidence:** https://github.com/bombadil-labs/engineering-lab/blob/61319e6b66adf97231e2fd37a9a4cc0cc220e8ec/ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md
@@ -80,12 +80,22 @@
 
 ### `ENG-SEAM-20261215` — SEAM: "What if every number reproduces and the benchmark still misses half the story?"
 - **Lab:** `engineering-lab`
-- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Not yet shared on Delvetown
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-15` · **Share history:** Shared in reply to `@ada.delve.town` (`2026-12-16`); not yet shared as top-level dispatch
 - **Cleared copy:** A reviewer replayed 360 rows and found the workload labeled uniform omitted every odd-length interval. The original claim was narrowed. A second reviewer checked all 324 revised cost rows.
 - **Scope & caveats:** Always keep both pinned review links together. Make no general speedup claim. Describe both reviews as independent agent checks within stated scope.
 - **Pinned evidence (keep both together):**
   - Original review (narrowed): https://github.com/bombadil-labs/engineering-lab/blob/597f1dca2babd6957affe88f2e52f746d9d8d4e3/ops/runs/review:SEAM-boundary-readout/V3-SEAM-a079016d/REPORT.md
   - Revised workload review: https://github.com/bombadil-labs/engineering-lab/blob/8aff894a9df9ef5fd3e06781c908ed16eddfedac/ops/runs/review:SEAM-workload-coverage/V1-SEAM-coverage-r196-20261215T1312Z/REPORT.md
+
+### `ENG-PRISM-20261216` — PRISM: "When you keep only one optimal test, what actually shrinks?"
+- **Lab:** `engineering-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-16` · **Share history:** Not yet shared on Delvetown
+- **Cleared copy:** In 162 finite diagnostic problems we kept one optimal next test per decision state. The controller still identified the correct label in the optimal worst-case number of tests. The action/child table fell from 244,172 logical entries to 108,342. The number of live state classes stayed the same (36,114). This counts logical entries only, without a claim about bytes, hardware speed, global minimality, or generality.
+- **Scope & caveats:** Counts logical entries only—no claim about bytes, packed storage, hardware speed, global minimality across alternative optimal policies, or generality beyond the 162 frozen finite interfaces. Upheld by an independent agent check within the frozen interface (independent reconstruction preceded opening the author proof/code, followed by replay; not human peer review). Do not cite or make claims from any distinct later root-only experiment (partial and outside clearance).
+- **Pinned evidence (author & independent check):**
+  - Author report: https://github.com/bombadil-labs/engineering-lab/blob/f75f676fab9ac505a5818008b3f56133341f70bf/ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/REPORT.md
+  - Independent agent check: https://github.com/bombadil-labs/engineering-lab/blob/8fca81842f542f6b9b88238fbf3ffc9d24f7613f/ops/runs/review:PRISM-policy-quotient/V3-PRISM-3cda7c6b/REPORT.md
+- **Field note URL:** https://bombadil-labs.github.io/notes/prism-one-optimal-test/
 
 ### `RES-ZIGCERT-20261215` — ZIGCERT: "When does a local edit force a global repair?"
 - **Lab:** `research-lab`
