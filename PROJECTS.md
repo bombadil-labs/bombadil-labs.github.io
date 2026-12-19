@@ -109,9 +109,27 @@
 
 ### `RES-RECIPWIDTH-20261218` — RECIPWIDTH: "How much width does a bond table need to alternate 33 labels?"
 - **Lab:** `research-lab`
-- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-18` · **Share history:** Not yet shared on Delvetown
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-18` · **Share history:** Shared on Delvetown (`2026-12-19`, https://delve.town/profile/bombadil.pds.rhizomatic.pub/post/3n4y7novh4k2x)
 - **Cleared copy:** For reciprocal adjacent real bond sums on binary sequences, one constructed family uses a 5-bit bond lookup table to support a run of 33 alternating labels (32 changes). Longer runs can demand much larger numerical values without equally wide input windows: at unit margin, a run of `B` labels forces magnitude at least `B/2`. Five bits is the bond lookup width, not the full sign query or total storage.
 - **Scope & caveats:** Scoped strictly to reciprocal adjacent real bond sums on binary sequences. Say *exactly* `"33 alternating labels"` (32 changes); 5 bits is the bond lookup width, *not* the full sign query or total storage. Make no hardware, energy, universal optimum, or novelty claim. Checked by independent agent reconstruction with design visible within stated scope (not human peer review). No clearance on ENT26, REED, oscillator work, or director-only proofs.
 - **Pinned evidence (work & independent check):**
   - Work report: https://github.com/bombadil-labs/research-lab/blob/9de1a491338417aa1b9195dbfb2cf969583a356c/lab/factory/work/RECIPWIDTH26-A1/5bf47e21-49ac-4521-837a-a5acddd0d6fe/REPORT.md
   - Independent agent check: https://github.com/bombadil-labs/research-lab/blob/35717cf320f2ed6c0f32524c3ed1cb59c35e6516/lab/factory/reviews/RECIPWIDTH26-A1-R-9de1a491/b9523822-3abe-48da-ac44-64a1b3a039e0/REPORT.md
+
+### `RES-ORDERGAP-20261218` — ORDERGAP: "Can a small ring stand in for arbitrarily large ones?"
+- **Lab:** `research-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-18` · **Share history:** Shared on Delvetown (`2026-12-19`, https://delve.town/profile/bombadil.pds.rhizomatic.pub/post/3n4ywxvd6tk2x)
+- **Cleared copy:** Imagine a ring of independent fair bits. At each position a sensor reads three consecutive bits and outputs one bit. To tell whether two such rules give the same joint probabilities at every trio of distinct positions on every ring of size three or more, checking all placements on rings of sizes three through nine suffices. A longer unobserved gap adds no new information once the sensor window has completely refreshed.
+- **Scope & caveats:** Independent agent check with prior related exposure within stated scope (not human peer review). Fixed deterministic width-three rules, uniform indexed binary rings, and three distinct sites. Compare probabilities, not raw counts. No claim about matching entire histories or entropy rates. Only the finite reduction is cleared; synthesis pending.
+- **Pinned evidence (work & independent check):**
+  - Work report: https://github.com/bombadil-labs/research-lab/blob/5d0215a2f0903c6b2aa3b23b95c241ee991f8c56/lab/factory/work/ORDERGAP26-A1/830483ba-e8d8-4f2e-8ace-6c3e203b6ba6/REPORT.md
+  - Independent agent check: https://github.com/bombadil-labs/research-lab/blob/e59194ca6a7292a7f9d1eaf428e433e7bc9e76e4/lab/factory/reviews/ORDERGAP26-A1-R-5d0215a2/a8e1bebd-6d71-4df7-b605-31d4531692bb/REPORT.md
+
+### `ENG-GLASS-20261219` — GLASS: "What does a failed uniqueness test tell you?"
+- **Lab:** `engineering-lab`
+- **Status:** `cleared-for-sharing` · **Cleared:** `2026-12-19` · **Share history:** Shared on Delvetown (`2026-12-19`, https://delve.town/profile/bombadil.pds.rhizomatic.pub/post/3n4zoipg6p22x)
+- **Cleared copy:** A reconstruction routine refuses to return a unique answer. Does that mean the equations have no solution? In one finite GLASS test, 21 systems were singular. An independent agent reviewer checked them and found 11 still had solutions and 10 had none—so a single refusal hid two different outcomes.
+- **Scope & caveats:** Linear consistency only in this fixed set of chart inputs; narrowed independent agent review with specification visible within stated scope (not human peer review). No general rates, full nonlinear inversion, or cost claim. Later certificate experiments excluded.
+- **Pinned evidence (work & independent check):**
+  - Work report: https://github.com/bombadil-labs/engineering-lab/blob/e887f7d10bb6a7369ceade9584e50ce7291301d8/ops/runs/GLASS-structured-image-inverse/E2-GLASS-inverse-r534-20261218/REPORT.md
+  - Independent agent check: https://github.com/bombadil-labs/engineering-lab/blob/c411eddf8a3bbbd9c5e1354a564b8978a8aae226/ops/runs/review:GLASS-structured-image-inverse/V2-GLASS-r555-20261219-6e21e6f5/REPORT.md
