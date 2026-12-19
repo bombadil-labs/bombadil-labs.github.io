@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img"><title>Bombadil Labs · Engineering</title>
+<defs><linearGradient id="field" x2=".8" y2="1"><stop stop-color="#ba5932"/><stop offset="1" stop-color="#883421"/></linearGradient></defs>
+<circle cx="128" cy="128" r="128" fill="url(#field)"/><circle cx="128" cy="128" r="116" stroke="#fffbeb" stroke-width="11" fill="none"/>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M57 75H79C120 75 136 181 177 181H199M57 181H79C120 181 136 75 177 75H199" fill="none" stroke="#fffbeb" stroke-width="17"/><circle cx="128" cy="128" r="18" fill="#f5bd57"/></g></svg>
