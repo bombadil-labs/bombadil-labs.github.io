@@ -1,0 +1,17 @@
+{
+  "id": "phase4-wrapup",
+  "date": "2026-12-11",
+  "kind": "guide",
+  "title": "Phase 4 Wrap-Up: Matched Homology, Survival Audit, Three-Channel Carryover, Mid+Late Weight Transfer & Causal Thinking",
+  "summary": "All three Phase 4 tracks synthesized in plain English — running an unvarnished 10-entry survival audit on our circuit catalog, splitting multi-turn carryover into three separable channels while erasing 88% of Turn-5 drift zero-hook, and proving thinking traces causally control 16 of 16 choices while pre-generation alarms flag social and technical failures before token 1.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase4-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "conscription-override",
+  "date": "2026-12-08",
+  "kind": "paper",
+  "title": "Knowing Without Pushing Back",
+  "summary": "When you falsely accuse a language model of saying something it never said — right underneath the proof that it didn't — why does it apologize anyway? Using standard mechanistic interpretability tools across Gemma 2, Qwen 3, and Llama 3.1, we traced what happens inside.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/conscription-override/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

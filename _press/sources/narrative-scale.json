@@ -1,0 +1,18 @@
+{
+  "id": "narrative-scale",
+  "date": "2026-12-09",
+  "kind": "paper",
+  "title": "What Scale Unlocks in Story Structure — and What Stays Broken",
+  "summary": "Scaling our small-model story algebra and coarse-graining tests from 1.5B up to 9B and 27B draws a sharp boundary: two-step role composition, late-reveal route planning, goal-relative roles, and a flat late-depth story plateau genuinely emerge — while clause-order inversion, louder default priors, and sparse-feature syntax collapse refuse to budge.",
+  "questions": [
+    "measurement",
+    "observation"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/narrative-scale/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

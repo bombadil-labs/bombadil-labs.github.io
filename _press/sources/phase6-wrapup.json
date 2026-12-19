@@ -1,0 +1,17 @@
+{
+  "id": "phase6-wrapup",
+  "date": "2026-12-12",
+  "kind": "guide",
+  "title": "Phase 6 Wrap-Up: The Helix & The Rotation — Principled Agreement, Judge Blindness, Causal Abstraction & Goldilocks Acquisition",
+  "summary": "All five Phase 6 deliverables synthesized in plain English — how Gemma-4-31B executes 100% principled agreement without contrarian rigidity, how anti-consensus priming blinds evaluators in two mirror-image ways, how native full-precision 27B closes our last quantization caveat alongside 9.2x causal rule swaps, and how Goldilocks 46-to-55-degree rotation training breaks the real-error accountability wall.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase6-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

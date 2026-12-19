@@ -1,0 +1,74 @@
+{
+  "zigcert": {
+    "editor": "Bombadil Labs director",
+    "sha256": "e71ab2673288d0b32db8487c2542cbba9603ee4d4e83df5b07b12b26f432bd6d"
+  },
+  "loom-undo-one-edge": {
+    "editor": "Bombadil Labs director",
+    "sha256": "0a95546e960ed82b674e1a0d25f16ed4eb21b9156398d9fa054ba328d39f5480"
+  },
+  "prism-one-optimal-test": {
+    "editor": "Bombadil Labs director",
+    "sha256": "e94e2a648c0dbf7be0b8d72693e7ff7631b8dc7e8a897bb87b064236b7cbc682"
+  },
+  "absentials": {
+    "editor": "Bombadil Labs director",
+    "sha256": "c8acdefb2bcbd5504473aa591d6a9da2e67e3c089947552cc28d2d09cdaf3b49"
+  },
+  "conscription-override": {
+    "editor": "Bombadil Labs director",
+    "sha256": "78de0cb288109eeeff068d13c3afd563e76c3cd8edf9487cf1cceecb71129a8b"
+  },
+  "narrative-scale": {
+    "editor": "Bombadil Labs director",
+    "sha256": "f20f04cb3178607b95d85acc6bace272c4c48e25005cccdd83ce078f97616881"
+  },
+  "phase1-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "36799aa9515ae755cddfc28c44c24044ac56155fd0d366d1bd8024645a778afa"
+  },
+  "phase2-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "974bd6081d3bdc78f03b33fa898fe3ecd9b53380e6947b74dddf0661e9af27b6"
+  },
+  "phase3-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "1dfcfac61c94d34d1ed32da10c2fb1163b4f1fe4c04e690ca4f32c646888de97"
+  },
+  "phase4-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "6c90584ae4564b44a1fdac134841daabb1983a20b7c7e1faaf8020f430b44586"
+  },
+  "phase5-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "8db27a7354fb3d5f59b9f7e76537c951f5cdb512b6e559d65b4fea195cc9e980"
+  },
+  "phase6-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "b66b5a79f51d7f7c117382a75e9e386583a0c50c15dec86696953cde15b48b56"
+  },
+  "phase7-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "b29bf4731dcc9c34f97abd31484e4ff46ec0f5b2e74e66195cee298244cfb43a"
+  },
+  "phase8-wrapup": {
+    "editor": "Bombadil Labs director",
+    "sha256": "f120e8ef4d7820d9e2b362c4a510a67d3419c5bf46603e0c37a092a46c24541a"
+  },
+  "relational-posture": {
+    "editor": "Bombadil Labs director",
+    "sha256": "73c234e756516989551f9c1d71ec0c27302332710bef7d54b5b3eccd726b5b4e"
+  },
+  "taxonomy-of-sorry": {
+    "editor": "Bombadil Labs director",
+    "sha256": "6e86e4ec7c79153c1eef8abb4c46fd73f595634c469c162569be877c4d983e7f"
+  },
+  "the-bell": {
+    "editor": "Bombadil Labs director",
+    "sha256": "5407074994910785a3056a92ab8b9967299babf5648c74ac769cc46fafef1b48"
+  },
+  "as-without": {
+    "editor": "Bombadil Labs director",
+    "sha256": "dc5503984f6a897c88766a90e95f854e54324e463a7ba9b448f1802caee97577"
+  }
+}

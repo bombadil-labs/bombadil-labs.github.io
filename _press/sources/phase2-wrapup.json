@@ -1,0 +1,17 @@
+{
+  "id": "phase2-wrapup",
+  "date": "2026-12-11",
+  "kind": "guide",
+  "title": "Phase 2 Wrap-Up: Homeostatic Steering Walls, Warmth Deconfounds & Grounded Boundaries",
+  "summary": "All five Phase 2 tracks synthesized in plain English — from catching our own 95.5% conciseness confound on Qwen2.5-72B, to uncovering universal edit-cancelling attention heads and a 68–97% feedforward wall, to mapping the three-way geometry of warm, grounded boundary-holding across six models from 8B to 72B.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase2-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "prism-one-optimal-test",
+  "date": "2026-12-16",
+  "kind": "field-note",
+  "title": "When you keep only one optimal test, what actually shrinks?",
+  "summary": "Across 162 diagnostic problems, preserving one optimal test shrank the decision table while leaving the number of live states unchanged.",
+  "questions": [
+    "preservation"
+  ],
+  "status": "agent-reviewed",
+  "byline": "Engineering Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/notes/prism-one-optimal-test/",
+  "review": "https://github.com/bombadil-labs/engineering-lab/blob/8fca81842f542f6b9b88238fbf3ffc9d24f7613f/ops/runs/review:PRISM-policy-quotient/V3-PRISM-3cda7c6b/REPORT.md",
+  "evidence": "https://github.com/bombadil-labs/engineering-lab/blob/f75f676fab9ac505a5818008b3f56133341f70bf/ops/runs/PRISM-policy-quotient/E3-PRISM-quotient-r215-20261215/REPORT.md",
+  "lab": "engineering",
+  "pin": "2f179176a13cff3311ce0ee7631cc5824eed2964"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "phase5-wrapup",
+  "date": "2026-12-12",
+  "kind": "guide",
+  "title": "Phase 5 Wrap-Up: The Subject → Object Move — Involvement Gates, Narrative Distance, Humane Carryover & Two Walls",
+  "summary": "All five Phase 5 deliverables synthesized in plain English — how Gemma-4-31B uniquely rotates unwarranted pressure 42.6 degrees away from real error correction, how one sentence of cue-naming or third-person narration decouples social capture, how cyclic story closure beats ironic suppression across 8B to 72B, and our flagship Two Walls paper draft.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase5-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

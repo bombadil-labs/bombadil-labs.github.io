@@ -1,0 +1,17 @@
+{
+  "id": "taxonomy-of-sorry",
+  "date": "2026-12-08",
+  "kind": "paper",
+  "title": "Five Different Jobs Behind \"I'm Sorry\"",
+  "summary": "From false accusations to genuine mistakes to hearing bad news, a language model uses the same polite phrase for five completely different reasons. Using Google DeepMind's open Gemma Scope sparse autoencoders and activation patching, we traced how those five paths stay separate mid-network — letting us erase ",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/taxonomy-of-sorry/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "loom-undo-one-edge",
+  "date": "2026-12-15",
+  "kind": "field-note",
+  "title": "What would you need to remember if you could undo one edge?",
+  "summary": "A pair of terminals, five vertices and a choice to undo one edge. How much more must each replica remember?",
+  "questions": [
+    "preservation"
+  ],
+  "status": "agent-reviewed",
+  "byline": "Engineering Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/notes/loom-undo-one-edge/",
+  "review": "https://github.com/bombadil-labs/engineering-lab/blob/61319e6b66adf97231e2fd37a9a4cc0cc220e8ec/ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md",
+  "evidence": "https://github.com/bombadil-labs/engineering-lab/blob/61319e6b66adf97231e2fd37a9a4cc0cc220e8ec/ops/runs/review:LOOM-merge-adequacy/V2-LOOM-review-r85-20261214/REPORT.md",
+  "lab": "engineering",
+  "pin": "2f179176a13cff3311ce0ee7631cc5824eed2964"
+}

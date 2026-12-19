@@ -1,0 +1,17 @@
+{
+  "id": "phase1-wrapup",
+  "date": "2026-12-10",
+  "kind": "guide",
+  "title": "Phase 1 Wrap-Up: A Friendly Field Guide Inside Language Models",
+  "summary": "Everything we asked, discovered, and ruled out across ten open language models from 2B to 72B — organized around our two core research programs, paired with a complete replication-ready map of every circuit, sparse switch, and steering recipe we found.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase1-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "phase3-wrapup",
+  "date": "2026-12-11",
+  "kind": "guide",
+  "title": "Phase 3 Wrap-Up: Pretrained Walls, Weight-Space Attention, Multi-Turn Hysteresis & Thinking Mode",
+  "summary": "All four Phase 3 tracks synthesized in plain English — proving pretraining builds the steering wall, showing tiny attention weight edits beat feedforward edits yet hit a free-text compliance wall, uncovering multi-turn self-enactment stickiness across five models, and testing same-weight thinking mode inside live two-model verification loops.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase3-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

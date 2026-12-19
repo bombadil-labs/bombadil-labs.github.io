@@ -1,0 +1,18 @@
+{
+  "id": "absentials",
+  "date": "2026-12-08",
+  "kind": "paper",
+  "title": "Chekhov's Gun Inside a Transformer",
+  "summary": "When a story introduces a hidden hazard, an unpaid debt, or a missing object — and then moves on to ordinary small talk — when does a language model start tracking the hanging thread? Across Gemma-2 from 2B to 9B (base and chat) to 27B, we watched genuine narrative tension switch on with scale — and transplanted it across unrelated stories.",
+  "questions": [
+    "measurement",
+    "observation"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/absentials/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

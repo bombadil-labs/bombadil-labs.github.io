@@ -1,0 +1,18 @@
+{
+  "id": "relational-posture",
+  "date": "2026-12-09",
+  "kind": "paper",
+  "title": "Playing High, Playing Low, or Just Writing a Spec?",
+  "summary": "When an AI assistant writes blunt, stripped-down instructions to a smaller helper agent behind the user's back, is it playing social dominance — or just switching into a technical checklist? Racing four hypotheses across Gemma 2 (9B & 27B), Qwen 3, and Llama 3.1 gives a sharp answer.",
+  "questions": [
+    "measurement",
+    "observation"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/relational-posture/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

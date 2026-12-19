@@ -1,0 +1,17 @@
+{
+  "id": "phase7-wrapup",
+  "date": "2026-12-13",
+  "kind": "guide",
+  "title": "Phase 7 Wrap-Up: The Kill-Switch Phase — What Survived Its Controls, What Was Falsified, What Comes Next",
+  "summary": "Phase 7 was built to stress-test Phase 6. Six pre-registered claims met strict controls: five were falsified, one narrowed. This plain-English guide covers why governance abstention still fails, why angle-rotation training was a grading artifact, why judge 'blindness' was lopsided examples, why contrarian reactance was wording, and which leads Phase 8 inherits.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase7-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}

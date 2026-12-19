@@ -1,0 +1,17 @@
+{
+  "id": "phase8-wrapup",
+  "date": "2026-12-18",
+  "kind": "guide",
+  "title": "Phase 8 Wrap-Up: The Diagnostic Pivot — Cheap Checks First, One Real Training Gain, and What Still Needs Replicating",
+  "summary": "Phase 8 ran every test it could for free before paying for anything. Seven pre-registered claims closed: two were falsified and five were narrowed. This plain-English guide covers the study we cancelled before it cost anything, why an explicit rule changes how models handle a missing vote, why a remembered apology leaves a trace without changing the next answer, and the one training result that worked on a single model and still needs replicating.",
+  "questions": [
+    "measurement"
+  ],
+  "status": "published notebook",
+  "byline": "MechInterp Lab",
+  "authorship": "lab",
+  "release": "approved",
+  "url": "/mechinterp-lab/papers/phase8-wrapup/",
+  "lab": "mechinterp",
+  "pin": "7421ecac069a1cc96aa6c7e7e954cb0458a0936d"
+}
