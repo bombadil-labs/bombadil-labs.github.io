@@ -177,11 +177,30 @@ for q, (t, sub, group) in QUESTIONS.items():
         + "</div><h2>Reading across labs</h2>"
         + listing(r for r in rows if q in r["questions"]),
     )
+inquiries = (ROOT / "inquiries.html").read_text()
+chapters = re.findall(r'<article id="([a-z-]+)" data-name="([^"]+)">', inquiries)
+ids = {slug for slug, _ in chapters}
+if not ids or len(ids) != len(chapters) or not set(re.findall(r'href="#([^"]+)"', inquiries)) <= ids | {"contents"}:
+    raise ValueError("Check inquiry anchors")
+contents = '<nav id="contents" aria-label="Inquiries">' + "".join(
+    f'<a href="#{slug}"><span>{i:02}</span>{esc(name)}</a>'
+    for i, (slug, name) in enumerate(chapters, 1)
+) + "</nav>"
+page(
+    "/inquiries/",
+    "Living inquiries",
+    "What happens when a piece of the world begins to carry a picture of the world inside it? And what happens when it acts on that picture?",
+    inquiries.replace("<!-- contents -->", contents),
+)
+invitation = (
+    '<aside class="invitation"><a href="/inquiries/">Living inquiries →</a>'
+    '<p>What is an observer? How does an idea become obvious? Nine questions that keep bringing our labs back to one another.</p></aside>'
+)
 page(
     "/questions/",
     "Questions",
     "Three ways into the work, across disciplines.",
-    "".join(map(question, QUESTIONS)),
+    invitation + "".join(map(question, QUESTIONS)),
 )
 
 
@@ -260,6 +279,7 @@ picks = listing(
 )
 front = home[: home.index('<nav class="nav-links"')] + nav + "</header>"
 front = front.replace("</head>", feed + "</head>")
+front += invitation
 front += (
     '<section class="shelf"><h2>Editor’s selection</h2>'
     + picks

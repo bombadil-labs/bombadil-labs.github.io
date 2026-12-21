@@ -33,3 +33,7 @@ The first command prints a preview. Approval stores a public snapshot in sources
     git diff --check
 
 Review the byline, links, RSS, homepage picks and changed files including untracked output before committing the release. Push to main and check public URLs. A publication does not authorize social posting. Keep the PR director's separate clearance and cadence. Scope the editorial selection in build.py and keep permanent URLs stable.
+
+## Living inquiries
+
+Edit inquiries.html here and rebuild. Preserve article IDs for inbound links and use plain text in data-name for the generated contents. When an idea changes, date the revision and retain a short account of what changed our minds. Link published work directly. Keep unpublished evidence and private conversations out of this public notebook. These editorial updates do not create research records or RSS entries.
