@@ -59,6 +59,8 @@ class Tests(unittest.TestCase):
             work = Path(tmp) / "site"
             desk = work / "_press"
             shutil.copytree(ROOT, desk)
+            shutil.copy(ROOT.parent / "style.css", work)
+
             draft = Path(tmp) / "private"
 
             def run(*args, ok=True):
@@ -97,6 +99,9 @@ class Tests(unittest.TestCase):
             run(*args, "--author-ok", h)
             subprocess.run([sys.executable, desk / "build.py"], check=True)
             page = (work / "research/test-only/index.html").read_text()
+            inquiries = (work / "inquiries/index.html").read_text()
+            self.assertRegex(inquiries, r'/style.css\?v=[a-f0-9]{12}')
+            self.assertIn('<div><a href="#observer"><span>01</span> Observation</a></div>', inquiries)
             self.assertIn("A. Writer · Human-written", page)
             self.assertNotIn("<script>", page)
             self.assertIn("Trial", (work / "essays/index.html").read_text())

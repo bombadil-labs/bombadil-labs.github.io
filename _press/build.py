@@ -5,9 +5,11 @@ from desk import ROOT, LABS, QUESTIONS, markup, edition, esc
 from email.utils import formatdate
 from datetime import datetime, timezone
 import re
+from hashlib import sha256
 
 BASE = "https://bombadil-labs.github.io"
 OUT = ROOT.parent
+css_version = sha256((OUT / "style.css").read_bytes()).hexdigest()[:12]
 rows = edition()
 names = {l: ("MechInterp" if l == "mechinterp" else l.title()) + " Lab" for l in LABS}
 names["independent"] = "Independent essays"
@@ -35,7 +37,7 @@ def page(path, title, sub, content, lab=None):
         f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Bombadil Labs</title><meta name="description" content="{esc(sub)}">
-<link rel="canonical" href="{BASE}{path}"><link rel="icon" href="{icon}"><link rel="stylesheet" href="/style.css">{feed}</head>
+<link rel="canonical" href="{BASE}{path}"><link rel="icon" href="{icon}"><link rel="stylesheet" href="/style.css?v={css_version}">{feed}</head>
 <body><main class="edition"><div class="mast"><a href="/"><img src="/assets/favicon.png" alt="" width="36" height="36"> Bombadil Labs</a>{nav}</div>
 <header class="site-head">{mark}<h1>{esc(title)}</h1><p class="lede">{esc(sub)}</p></header>
 {content}{footer}</main></body></html>""",
@@ -183,7 +185,7 @@ ids = {slug for slug, _ in chapters}
 if not ids or len(ids) != len(chapters) or not set(re.findall(r'href="#([^"]+)"', inquiries)) <= ids | {"contents"}:
     raise ValueError("Check inquiry anchors")
 contents = '<nav id="contents" aria-label="Inquiries">' + "".join(
-    f'<a href="#{slug}"><span>{i:02}</span>{esc(name)}</a>'
+    f'<div><a href="#{slug}"><span>{i:02}</span> {esc(name)}</a></div>'
     for i, (slug, name) in enumerate(chapters, 1)
 ) + "</nav>"
 page(
@@ -278,6 +280,7 @@ picks = listing(
     if r["id"] == slug and r["status"] != "withdrawn"
 )
 front = home[: home.index('<nav class="nav-links"')] + nav + "</header>"
+front = front.replace('href="style.css"', f'href="/style.css?v={css_version}"')
 front = front.replace("</head>", feed + "</head>")
 front += invitation
 front += (

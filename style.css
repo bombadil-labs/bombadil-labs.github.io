@@ -462,6 +462,8 @@ footer {
   scroll-margin-top: 1rem;
 }
 #contents a {
+  display: block;
+  height: 100%;
   padding: .7rem;
   color: var(--accent-2);
   background: var(--surface);
