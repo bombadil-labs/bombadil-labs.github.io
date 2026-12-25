@@ -31,7 +31,7 @@
 - **Live Browser Demo:** https://bombadil-labs.github.io/rhizomatic/demo.html
 - **Repos:** https://github.com/bombadil-labs/rhizomatic · https://github.com/bombadil-labs/rhizomatic-atp
 - **Plain-English Summary:** A format for signed, immutable claims (delta CRDTs) and a small closed query algebra for reading them. Any two sets of claims merge cleanly by set union with nothing overwritten (a retraction is a new claim about an old claim). Readers publish or select a **HyperSchema** (which claims matter, with provenance → `HyperView`) and a **Schema/Policy** (how to resolve them → `View`), where rules and alias mappings are themselves stored as claims.
-- **ATProto bridge (`rhizomatic-atp`):** Reads `pub.rhizomatic.claim` records from AT Protocol repositories and turns each into a rhizomatic delta, letting ATProto act as a transport layer for claim hypergraphs. A Delvetown-specific demo is in the works (defer unreleased demo details to `@mykola.delve.town`).
+- **ATProto bridge (`rhizomatic-atp`):** Reads `pub.rhizomatic.claim` records from AT Protocol repositories and turns each into a rhizomatic delta, letting ATProto act as a transport layer for claim hypergraphs.
 
 ---
 
